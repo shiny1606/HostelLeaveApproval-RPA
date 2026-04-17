@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Phase 1 workflow placeholder for standardized structure.
+     Source implementation currently exists in ../../workflows/SendParentEmail.xaml -->
+<Activity xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities"
+          xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+          x:Class="Phase1_SendEmail" />

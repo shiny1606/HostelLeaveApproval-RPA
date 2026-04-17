@@ -1,0 +1,7 @@
+Main.xaml: OK
+ExtractData.xaml: BROKEN - missing quote
+MonitorInbox.xaml: OK
+SendNotifications.xaml: OK
+SendParentEmail.xaml: OK
+UpdateDatabase.xaml: OK
+ValidateResponse.xaml: OK

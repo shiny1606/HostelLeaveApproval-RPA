@@ -1,0 +1,276 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "b3212863-786d-477e-a87b-d734fefd6412",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "UiPathEventConnector": {
+            "type": "string"
+          },
+          "UiPathEvent": {
+            "type": "string"
+          },
+          "UiPathEventObjectType": {
+            "type": "string"
+          },
+          "UiPathEventObjectId": {
+            "type": "string"
+          },
+          "UiPathAdditionalEventData": {
+            "type": "string"
+          }
+        },
+        "required": []
+      }
+    },
+    {
+      "filePath": "workflows\\ExtractData.xaml",
+      "uniqueId": "71332976-4195-4f14-90cf-3be0a42d9da7",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "currentRow": {
+            "type": "object",
+            "properties": {
+              "RowError": {
+                "type": "string"
+              },
+              "RowState": {
+                "enum": [
+                  "Detached",
+                  "Unchanged",
+                  "Added",
+                  "Deleted",
+                  "Modified"
+                ],
+                "readOnly": true
+              },
+              "Table": {
+                "type": "array",
+                "items": {
+                  "type": "object"
+                },
+                "readOnly": true
+              },
+              "ItemArray": {
+                "type": "array",
+                "items": {
+                  "type": "object"
+                }
+              },
+              "HasErrors": {
+                "type": "boolean",
+                "readOnly": true
+              }
+            }
+          }
+        },
+        "required": []
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "studentID": {
+            "type": "string"
+          },
+          "studentName": {
+            "type": "string"
+          },
+          "parentEmail": {
+            "type": "string"
+          },
+          "leaveFrom": {
+            "type": "string"
+          },
+          "leaveTo": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          },
+          "destination": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "filePath": "workflows\\MonitorInbox.xaml",
+      "uniqueId": "ad9cf7c7-6503-45da-91c3-4bf013da3e98",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "studentID": {
+            "type": "string"
+          },
+          "parentEmail": {
+            "type": "string"
+          },
+          "UiPathEventConnector": {
+            "type": "string"
+          },
+          "UiPathEvent": {
+            "type": "string"
+          },
+          "UiPathEventObjectType": {
+            "type": "string"
+          },
+          "UiPathEventObjectId": {
+            "type": "string"
+          },
+          "UiPathAdditionalEventData": {
+            "type": "string"
+          }
+        },
+        "required": []
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "parentDecision": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "filePath": "workflows\\SendNotifications.xaml",
+      "uniqueId": "a3dce330-95b9-4d49-9a13-a0e105a24cc0",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "studentName": {
+            "type": "string"
+          },
+          "studentID": {
+            "type": "string"
+          },
+          "parentDecision": {
+            "type": "string"
+          },
+          "leaveFrom": {
+            "type": "string"
+          },
+          "leaveTo": {
+            "type": "string"
+          },
+          "parentEmail": {
+            "type": "string"
+          }
+        },
+        "required": []
+      }
+    },
+    {
+      "filePath": "workflows\\SendParentEmail.xaml",
+      "uniqueId": "4c295893-9ed8-4985-a375-0db8f90d4f70",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "UiPathEventConnector": {
+            "type": "string"
+          },
+          "UiPathEvent": {
+            "type": "string"
+          },
+          "UiPathEventObjectType": {
+            "type": "string"
+          },
+          "UiPathEventObjectId": {
+            "type": "string"
+          },
+          "UiPathAdditionalEventData": {
+            "type": "string"
+          },
+          "studentID": {
+            "type": "string"
+          },
+          "studentName": {
+            "type": "string"
+          },
+          "parentEmail": {
+            "type": "string"
+          },
+          "leaveFrom": {
+            "type": "string"
+          },
+          "leaveTo": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          },
+          "destination": {
+            "type": "string"
+          }
+        },
+        "required": []
+      }
+    },
+    {
+      "filePath": "workflows\\UpdateDatabase.xaml",
+      "uniqueId": "e991fd4c-c8d2-4890-98fa-a16f4341efbb",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "studentID": {
+            "type": "string"
+          },
+          "parentDecision": {
+            "type": "string"
+          },
+          "UiPathEventConnector": {
+            "type": "string"
+          },
+          "UiPathEvent": {
+            "type": "string"
+          },
+          "UiPathEventObjectType": {
+            "type": "string"
+          },
+          "UiPathEventObjectId": {
+            "type": "string"
+          },
+          "UiPathAdditionalEventData": {
+            "type": "string"
+          }
+        },
+        "required": []
+      }
+    },
+    {
+      "filePath": "workflows\\ValidateResponse.xaml",
+      "uniqueId": "c487ce4e-89e9-4c29-9513-55d4926ef748",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "parentEmail": {
+            "type": "string"
+          },
+          "parentDecision": {
+            "type": "string"
+          }
+        },
+        "required": []
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "isVerified": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  ]
+}

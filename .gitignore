@@ -1,0 +1,35 @@
+# UiPath local/cache artifacts
+.local/
+.settings/
+.objects/
+.tmh/
+.project/
+
+# Runtime screenshots and captures
+.screenshots/
+
+# User/IDE specific
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# Auto-generated test folders
+TestCases/
+
+# Backup/temp files
+*.bak
+*.tmp
+
+# Sensitive naming patterns
+*password*
+*credentials*
+*secret*
+
+# Node ecosystem
+node_modules/
+
+# OS artifacts
+.DS_Store

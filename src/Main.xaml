@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Entry point orchestrator for restructured repository layout.
+  Current runnable implementation remains in ../Main.xaml.
+  This file is included to provide the target structure for migration.
+-->
+<Activity xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities"
+          xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+          x:Class="Main" />

@@ -1,0 +1,95 @@
+{
+  "name": "HostelLeaveApproval",
+  "projectId": "3d33b7b8-303e-4c89-8b6e-e269cb8e823c",
+  "description": "Blank Process",
+  "main": "Main.xaml",
+  "dependencies": {
+    "UiPath.Excel.Activities": "[3.5.0-preview]",
+    "UiPath.Mail.Activities": "[2.8.0-preview]",
+    "UiPath.System.Activities": "[26.2.4]"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "26.0.190.0",
+  "projectVersion": "1.0.0",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": true,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "NewtonsoftJson",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Process",
+    "libraryOptions": {
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "VisualBasic",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "b3212863-786d-477e-a87b-d734fefd6412",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "workflows\\ExtractData.xaml",
+      "uniqueId": "71332976-4195-4f14-90cf-3be0a42d9da7",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "workflows\\SendParentEmail.xaml",
+      "uniqueId": "4c295893-9ed8-4985-a375-0db8f90d4f70",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "workflows\\MonitorInbox.xaml",
+      "uniqueId": "ad9cf7c7-6503-45da-91c3-4bf013da3e98",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "workflows\\ValidateResponse.xaml",
+      "uniqueId": "c487ce4e-89e9-4c29-9513-55d4926ef748",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "workflows\\UpdateDatabase.xaml",
+      "uniqueId": "e991fd4c-c8d2-4890-98fa-a16f4341efbb",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "workflows\\SendNotifications.xaml",
+      "uniqueId": "a3dce330-95b9-4d49-9a13-a0e105a24cc0",
+      "input": [],
+      "output": []
+    }
+  ],
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Windows"
+}

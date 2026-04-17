@@ -1,0 +1,5 @@
+﻿Auth string built: AHNoaW55MzQyMEBnbWFp...
+GREETING: * OK Gimap ready for requests from 118.185.86.38 41be03b00d2f7-c7707614e2bmb243664192a12
+AUTH RESP: 
+=== AUTH FAILED - checking CAPABILITY ===
+CAPABILITY: 
